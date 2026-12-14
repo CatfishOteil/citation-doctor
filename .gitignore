@@ -1,0 +1,8 @@
+# Local run state and generated reports — never published
+__pycache__/
+*.pyc
+runs/
+run-log*.json
+*.local.json
+.env
+.DS_Store

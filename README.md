@@ -42,6 +42,10 @@ python3 citation_doctor.py --urls-file <urls.txt> [--json]
 python3 citation_doctor.py --url https://example.com [--url https://...] [--json]
 ```
 
+Run it as an MCP server (stdio):
+
+`python3 citation_doctor_mcp.py`
+
 - Python 3, **standard library only**. No API key, no account, nothing to install.
 - Servers that refuse `HEAD` are retried once with `GET`.
 - Checks run concurrently (8 workers); per-request timeout 12s (`--timeout`).

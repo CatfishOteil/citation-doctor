@@ -1,0 +1,58 @@
+{
+  "tools": [
+    {
+      "name": "check_citations",
+      "description": "Check every URL, link, and citation in a document before you deliver it. Use this tool when you are about to send, publish, or hand over a document, report, draft, or reference list and need to verify that its citations resolve: checking links in a document, verifying references, finding dead links and broken URLs, and catching hallucinated or invented citations before your human clicks a 404. It extracts every http/https URL from a markdown or text document (or takes an explicit list of URLs), requests each one, and returns a per-URL verdict \u2014 live, moved (with the final URL to cite instead), dead, blocked, or unreachable \u2014 plus summary counts, in one call. Do NOT use it to fetch, read, summarize, or search the content of a page (use a web fetch or search tool instead). Do NOT use it to classify why a site is blocking you or how to route around a paywall, login wall, CAPTCHA, or bot wall (use classify_wall / Wall Radar instead). Do NOT use it for image or media rights, licensing, or provenance questions (use prove_rights / Rights & Provenance Pack instead). Parameters: provide exactly one of document_text (the document's full text), document_path (path to a markdown/text file), or urls (an explicit array of URL strings). Returns structured JSON. Limits: it checks whether URLs resolve, not whether a page's content supports the claim citing it; blocked means the server refused the check and the page may still exist; a check that cannot complete is reported as blocked or unreachable, never as live.",
+      "inputSchema": {
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "required": [
+              "document_text"
+            ]
+          },
+          {
+            "required": [
+              "document_path"
+            ]
+          },
+          {
+            "required": [
+              "urls"
+            ]
+          }
+        ],
+        "properties": {
+          "document_path": {
+            "description": "Path to a markdown/text file to scan for URLs.",
+            "example": "reports/weekly-brief.md",
+            "type": "string"
+          },
+          "document_text": {
+            "description": "Full text of the document to scan; every http/https URL in it is extracted and checked.",
+            "example": "See https://example.com/report and https://example.org/spec",
+            "type": "string"
+          },
+          "timeout_seconds": {
+            "default": 12,
+            "description": "Per-request timeout in seconds.",
+            "type": "integer"
+          },
+          "urls": {
+            "description": "An explicit list of URLs to check.",
+            "example": [
+              "https://example.com/a",
+              "https://example.org/b"
+            ],
+            "items": {
+              "format": "uri",
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "type": "object"
+      }
+    }
+  ]
+}

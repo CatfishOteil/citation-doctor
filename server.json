@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.PLACEHOLDER-OWNER/check-citations",
+  "title": "Citation Doctor",
+  "description": "Check every URL in a document: live, moved, dead, blocked, or unreachable, with summary counts.",
+  "version": "1.0.0",
+  "_status": "DRAFT \u2014 not yet published to the Official MCP Registry. Before publishing: replace PLACEHOLDER-OWNER with the repository owner's GitHub username, and replace the remote URL with a live public HTTPS endpoint. The self-hosted script in this repository needs no endpoint.",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "HOSTED_ENDPOINT_PENDING"
+    }
+  ]
+}

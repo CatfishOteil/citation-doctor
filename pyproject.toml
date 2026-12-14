@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "citation-doctor"
+version = "0.1.0"
+description = "Checks every URL in a document and classifies each live / moved / dead / blocked / unreachable. A Widget Shop micro-tool for AI agents."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "The Widget Shop" },
+]
+keywords = ["mcp", "model-context-protocol", "citation-checker", "link-checker", "url-checker", "ai-agents", "python"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Text Processing :: Markup",
+]
+dependencies = []
+
+[project.scripts]
+citation-doctor = "citation_doctor:main"
+citation-doctor-mcp = "citation_doctor_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/CatfishOteil/citation-doctor"
+Repository = "https://github.com/CatfishOteil/citation-doctor"
+
+[tool.setuptools]
+py-modules = ["citation_doctor", "citation_doctor_mcp"]

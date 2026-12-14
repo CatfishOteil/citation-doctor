@@ -1,0 +1,45 @@
+{
+  "tool": "check_citations",
+  "version": "1.0",
+  "source": "test-document.md",
+  "urls_checked": 5,
+  "summary": {
+    "moved": 1,
+    "live": 2,
+    "dead": 1,
+    "unreachable": 1
+  },
+  "results": [
+    {
+      "url": "http://arxiv.org/abs/2305.10601",
+      "status": 200,
+      "verdict": "moved",
+      "final_url": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "url": "https://example.com/",
+      "status": 200,
+      "verdict": "live",
+      "final_url": null
+    },
+    {
+      "url": "https://example.com/no-such-page-citation-doctor-test",
+      "status": 404,
+      "verdict": "dead",
+      "final_url": null
+    },
+    {
+      "url": "https://nonexistent-domain-citation-doctor-test.invalid/page",
+      "status": null,
+      "verdict": "unreachable",
+      "final_url": null,
+      "error": "Remote end closed connection without response"
+    },
+    {
+      "url": "https://www.python.org/",
+      "status": 200,
+      "verdict": "live",
+      "final_url": null
+    }
+  ]
+}

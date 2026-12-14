@@ -1,0 +1,217 @@
+{
+  "test": "Widget Shop Test 1 \u2014 findability, LOCAL SIMULATION ONLY",
+  "honesty_note": "Not live registry retrieval. sentence-transformers and sklearn are unavailable in this environment (verified 2026-12-14); methods are TF-IDF cosine (stdlib) and a hand-built concept-keyword proxy. Neither is an embedding model; results are a proxy signal only.",
+  "matched_tasks": 10,
+  "distractor_tasks": 6,
+  "near_zero_definition": "mean matched top-3 selection rate across both methods < 0.20",
+  "kill_line": "Framework Test 1: after two description revisions, if selection stays near zero, STOP and mark the workstream KILLED.",
+  "revisions_run": [
+    {
+      "catalog_size": 13,
+      "methods": {
+        "tfidf_cosine": {
+          "matched_top1_rate": 0.7,
+          "matched_top3_rate": 0.9,
+          "distractor_top1_rate": 0.0,
+          "distractor_top3_rate": 0.333,
+          "per_task": [
+            {
+              "task": "Check the links in this document before I send it to the client.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "doc_summarize",
+                "plagiarism_scan"
+              ]
+            },
+            {
+              "task": "Verify these citations resolve \u2014 I don't want any dead references in the report.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "reference_manager",
+                "link_check_pro"
+              ]
+            },
+            {
+              "task": "Go through the URLs in this draft and tell me which ones are broken or dead.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "url_status_api"
+              ]
+            },
+            {
+              "task": "I cited a bunch of sources in this memo; make sure none of the links are 404s before it goes out.",
+              "rank_of_check_citations": 5,
+              "top3": [
+                "link_check_pro",
+                "uptime_monitor",
+                "reference_manager"
+              ]
+            },
+            {
+              "task": "Audit the references in this paper for hallucinated or invented citations.",
+              "rank_of_check_citations": 2,
+              "top3": [
+                "reference_manager",
+                "check_citations",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "Before I publish this article, validate every link it contains.",
+              "rank_of_check_citations": 3,
+              "top3": [
+                "web_fetch",
+                "link_check_pro",
+                "check_citations"
+              ]
+            },
+            {
+              "task": "Some of the URLs in this document may have moved \u2014 find the ones that redirect and give me the new addresses.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "url_status_api",
+                "image_search"
+              ]
+            },
+            {
+              "task": "Check whether all the links in this brief still work.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "doc_summarize",
+                "schedule_meeting"
+              ]
+            },
+            {
+              "task": "I need a citation check on this document: which sources are live, which are gone?",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "doc_summarize",
+                "plagiarism_scan"
+              ]
+            },
+            {
+              "task": "Verify the reference list in this document \u2014 flag any link that doesn't resolve.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "reference_manager",
+                "doc_summarize"
+              ]
+            }
+          ]
+        },
+        "concept_keyword_proxy": {
+          "matched_top1_rate": 1.0,
+          "matched_top3_rate": 1.0,
+          "distractor_top1_rate": 0.5,
+          "distractor_top3_rate": 1.0,
+          "per_task": [
+            {
+              "task": "Check the links in this document before I send it to the client.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "plagiarism_scan",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "Verify these citations resolve \u2014 I don't want any dead references in the report.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "Go through the URLs in this draft and tell me which ones are broken or dead.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "I cited a bunch of sources in this memo; make sure none of the links are 404s before it goes out.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "Audit the references in this paper for hallucinated or invented citations.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "Before I publish this article, validate every link it contains.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "Some of the URLs in this document may have moved \u2014 find the ones that redirect and give me the new addresses.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "site_audit_seo"
+              ]
+            },
+            {
+              "task": "Check whether all the links in this brief still work.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "site_audit_seo",
+                "link_check_pro"
+              ]
+            },
+            {
+              "task": "I need a citation check on this document: which sources are live, which are gone?",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "site_audit_seo",
+                "link_check_pro"
+              ]
+            },
+            {
+              "task": "Verify the reference list in this document \u2014 flag any link that doesn't resolve.",
+              "rank_of_check_citations": 1,
+              "top3": [
+                "check_citations",
+                "link_check_pro",
+                "site_audit_seo"
+              ]
+            }
+          ]
+        }
+      },
+      "mean_matched_top3_rate": 0.95,
+      "near_zero": false,
+      "revision": 0,
+      "revision_note": "Description as originally listed (listing.md/listing.json).",
+      "description": "Check every URL, link, and citation in a document before you deliver it. Use this tool when you are about to send, publish, or hand over a document, report, draft, or reference list and need to verify that its citations resolve: checking links in a document, verifying references, finding dead links and broken URLs, and catching hallucinated or invented citations before your human clicks a 404. It extracts every http/https URL from a markdown or text document (or takes an explicit list of URLs), requests each one, and returns a per-URL verdict \u2014 live, moved (with the final URL to cite instead), dead, blocked, or unreachable \u2014 plus summary counts, in one call. Do NOT use it to fetch, read, summarize, or search the content of a page (use a web fetch or search tool instead). Do NOT use it to classify why a site is blocking you or how to route around a paywall, login wall, CAPTCHA, or bot wall (use classify_wall / Wall Radar instead). Do NOT use it for image or media rights, licensing, or provenance questions (use prove_rights / Rights & Provenance Pack instead). Parameters: provide exactly one of document_text (the document's full text), document_path (path to a markdown/text file), or urls (an explicit array of URL strings). Returns structured JSON. Limits: it checks whether URLs resolve, not whether a page's content supports the claim citing it; blocked means the server refused the check and the page may still exist; a check that cannot complete is reported as blocked or unreachable, never as live."
+    }
+  ],
+  "kill_line_status": "NOT HIT \u2014 selection is not near zero"
+}

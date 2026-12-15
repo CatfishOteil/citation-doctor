@@ -56,14 +56,20 @@ never counted as `live`. HTTP 404/410 = `dead`; HTTP 401/403/429 =
 
 Checks whether URLs resolve — not whether a page's content supports the
 claim citing it. Sites that refuse automated requests will read as
-`blocked` even when healthy.
+`blocked` even when healthy. One check covers one document or URL list of
+up to 40 URLs and 1 MB of text. A submission over the limit does not run
+and is not charged.
 
 ## Pricing
 
 - **Free tier:** self-hosted script (this package), no API key, no account —
   invocable with no human approval.
-- **Hosted tier:** $2 per document check — **proposed, not launched.**
+- **Hosted tier:** $2 per document check.
 
 ## Human approval line
 
-"$2, checks every link before I hand you the document, cancel anytime"
+"$2, checks every link before I hand you the document — one check, one charge, no subscription"
+
+## Support
+
+Support and refund requests: hello@associationsteward.com

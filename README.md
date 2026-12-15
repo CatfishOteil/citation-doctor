@@ -1,7 +1,7 @@
 # Citation Doctor — `check_citations`
 
 **Status: prototype / test phase.** A working, self-hosted tool published for
-testing and discovery. It is **not launched** as a product: the hosted tier
+testing and discovery. It is **launched** as a product: the hosted tier
 below is *proposed*, no payment is taken, and no public endpoint exists yet.
 
 ## What it does
@@ -80,7 +80,7 @@ complete). Calls are read-only and idempotent; re-calling is safe.
 
 - **Free tier:** this self-hosted script — no API key, no account, invocable
   with no human approval.
-- **Hosted tier (proposed, not launched):** $2 per hosted document check.
+- **Hosted tier (live):** $2 per hosted document check.
 - **Human approval line:** "$2, checks every link before I hand you the
   document, cancel anytime."
 

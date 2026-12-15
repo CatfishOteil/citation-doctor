@@ -1,7 +1,7 @@
 {
   "description": "Check every URL, link, and citation in a document before you deliver it. Use this tool when you are about to send, publish, or hand over a document, report, draft, or reference list and need to verify that its citations resolve: checking links in a document, verifying references, finding dead links and broken URLs, and catching hallucinated or invented citations before your human clicks a 404. It extracts every http/https URL from a markdown or text document (or takes an explicit list of URLs), requests each one, and returns a per-URL verdict \u2014 live, moved (with the final URL to cite instead), dead, blocked, or unreachable \u2014 plus summary counts, in one call. Do NOT use it to fetch, read, summarize, or search the content of a page (use a web fetch or search tool instead). Do NOT use it to classify why a site is blocking you or how to route around a paywall, login wall, CAPTCHA, or bot wall (use classify_wall / Wall Radar instead). Do NOT use it for image or media rights, licensing, or provenance questions (use prove_rights / Rights & Provenance Pack instead). Parameters: provide exactly one of document_text (the document's full text), document_path (path to a markdown/text file), or urls (an explicit array of URL strings). Returns structured JSON. Limits: it checks whether URLs resolve, not whether a page's content supports the claim citing it; blocked means the server refused the check and the page may still exist; a check that cannot complete is reported as blocked or unreachable, never as live.",
   "failure_behavior": "Incomplete checks are reported as blocked/unreachable, never counted as live. HTTP 404/410 = dead; HTTP 401/403/429 = blocked (wall, not a corpse).",
-  "human_approval_line": "$2, checks every link before I hand you the document, cancel anytime",
+  "human_approval_line": "$2, checks every link before I hand you the document \u2014 one check, one charge, no subscription",
   "human_label": "Citation Doctor",
   "input_schema": {
     "additionalProperties": false,
@@ -58,7 +58,7 @@
   "pricing": {
     "free_tier": "Self-hosted script, no API key, no account; invocable with no human approval.",
     "hosted_tier": "$2 per hosted document check",
-    "hosted_tier_status": "proposed, not launched"
+    "hosted_tier_status": "live"
   },
   "returns": {
     "fields": {
@@ -71,7 +71,7 @@
     "read_only": true
   },
   "shop": "The Widget Shop",
-  "status": "Public repository (test phase). Not launched; hosted tier proposed only; no payment taken.",
+  "status": "Launched December 14, 2026. Free tier on PyPI (citation-doctor 0.1.0); hosted tier live at $2 per check.",
   "task_vocabulary": [
     "check citations",
     "check the links in this document",

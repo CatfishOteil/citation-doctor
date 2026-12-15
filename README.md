@@ -1,8 +1,9 @@
 # Citation Doctor — `check_citations`
 
-**Status: prototype / test phase.** A working, self-hosted tool published for
-testing and discovery. It is **not launched** as a product: the hosted tier
-below is *proposed*, no payment is taken, and no public endpoint exists yet.
+**Status: LAUNCHED December 14, 2026.** The free tier is this self-hosted
+package (also on PyPI as `citation-doctor` 0.1.0). The hosted tier is live:
+$2 per document check, paid per call at the hosted endpoint — one check,
+one charge, no subscription.
 
 ## What it does
 
@@ -42,10 +43,6 @@ python3 citation_doctor.py --urls-file <urls.txt> [--json]
 python3 citation_doctor.py --url https://example.com [--url https://...] [--json]
 ```
 
-Run it as an MCP server (stdio):
-
-`python3 citation_doctor_mcp.py`
-
 - Python 3, **standard library only**. No API key, no account, nothing to install.
 - Servers that refuse `HEAD` are retried once with `GET`.
 - Checks run concurrently (8 workers); per-request timeout 12s (`--timeout`).
@@ -84,9 +81,9 @@ complete). Calls are read-only and idempotent; re-calling is safe.
 
 - **Free tier:** this self-hosted script — no API key, no account, invocable
   with no human approval.
-- **Hosted tier (proposed, not launched):** $2 per hosted document check.
+- **Hosted tier (live):** $2 per hosted document check.
 - **Human approval line:** "$2, checks every link before I hand you the
-  document, cancel anytime."
+  document — one check, one charge, no subscription."
 
 ## Files in this repository
 

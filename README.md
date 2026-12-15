@@ -1,8 +1,9 @@
 # Citation Doctor — `check_citations`
 
-**Status: prototype / test phase.** A working, self-hosted tool published for
-testing and discovery. It is **launched** as a product: the hosted tier
-below is *proposed*, no payment is taken, and no public endpoint exists yet.
+**Status: LAUNCHED December 14, 2026.** The free tier is this self-hosted
+package (also on PyPI as `citation-doctor` 0.1.0). The hosted tier is live:
+$2 per document check, paid per call at the hosted endpoint — one check,
+one charge, no subscription.
 
 ## What it does
 
@@ -82,7 +83,7 @@ complete). Calls are read-only and idempotent; re-calling is safe.
   with no human approval.
 - **Hosted tier (live):** $2 per hosted document check.
 - **Human approval line:** "$2, checks every link before I hand you the
-  document, cancel anytime."
+  document — one check, one charge, no subscription."
 
 ## Files in this repository
 

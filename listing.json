@@ -71,7 +71,7 @@
     "read_only": true
   },
   "shop": "The Widget Shop",
-  "status": "Public repository (test phase). Not launched; hosted tier proposed only; no payment taken.",
+  "status": "Launched December 14, 2026. Free tier on PyPI (citation-doctor 0.1.0); hosted tier live at $2 per check.",
   "task_vocabulary": [
     "check citations",
     "check the links in this document",

@@ -1,6 +1,6 @@
 # Listing — Citation Doctor (`check_citations`)
 
-**Status:** published in this public repository as a test-phase listing. **Not launched. No payment taken.**
+**Status:** LAUNCHED December 14, 2026. Free tier on PyPI; hosted tier live at the $2 Shelf endpoint.
 
 - **Machine name (namespaced, verb–noun):** `check_citations`
 - **Human label:** Citation Doctor

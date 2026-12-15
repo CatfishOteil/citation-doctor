@@ -1,6 +1,6 @@
 {
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-    "_status": "LIVE package, registry submission next \u2014 citation-doctor 0.1.0 was published to PyPI on Dec 14, 2026 (https://pypi.org/project/citation-doctor/). This manifest is ready to submit to the Official MCP Registry.",
+    "_status": "Published to PyPI (citation-doctor 0.1.1, Dec 14, 2026) and submitted to the Official MCP Registry at launch. Hosted endpoint (x402, mcp.twodollarshelf.com) joins this entry as a remote when it deploys.",
     "description": "Checks every URL in a document and classifies each live / moved / dead / blocked / unreachable.",
     "name": "io.github.CatfishOteil/citation-doctor",
     "packages": [
@@ -11,9 +11,9 @@
             "transport": {
                 "type": "stdio"
             },
-            "version": "0.1.0"
+            "version": "0.1.2"
         }
     ],
     "title": "Citation Doctor",
-    "version": "0.1.0"
+    "version": "0.1.2"
 }

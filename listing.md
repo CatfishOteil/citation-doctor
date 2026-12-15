@@ -64,7 +64,7 @@ and is not charged.
 
 - **Free tier:** self-hosted script (this package), no API key, no account —
   invocable with no human approval.
-- **Hosted tier:** $2 per document check.
+- **Hosted tier:** $2 per document check — paid per call in USDC via x402 at the hosted MCP endpoint (https://mcp.twodollarshelf.com/mcp); no account, no API key, no checkout.
 
 ## Human approval line
 

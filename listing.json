@@ -101,5 +101,14 @@
     "A document, report, draft, email, or reference list is about to be sent, published, or handed to a human and its links/citations have not been verified.",
     "You suspect dead links, broken URLs, moved pages, or hallucinated citations.",
     "You need, in one call, a per-URL verdict list plus summary counts."
-  ]
+  ],
+  "hosted_tier_status": "live",
+  "hosted_endpoint": "https://mcp.twodollarshelf.com/mcp",
+  "payment": {
+    "protocol": "x402",
+    "network": "base",
+    "asset": "USDC",
+    "price_usd": 2.0,
+    "settlement": "settles only when the check runs"
+  }
 }

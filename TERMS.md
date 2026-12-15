@@ -1,6 +1,6 @@
-# Citation Doctor — Terms of Service
+# Citation Doctor — Terms of Service (ADOPTED)
 
-*Adopted in whole by Antoine Schellinger on December 14, 2026. These terms take effect at launch; until launch, the hosted tier remains in test phase and no payment is taken under them.*
+*Adopted in whole by Antoine Schellinger, December 14, 2026, from the media counsel desk redline of the same date. Rulings applied as recommended by the desk: principal-as-customer (§3); size limits incorporated by reference to the listing (§4); support address hello@associationsteward.com and automatic refunds where a failure to run is detected (§5); 24-month run-record retention and absolute no-training commitment (§6); no refund for checks stopped for abuse (§7); per-check liability cap (§9); venue Montgomery County, Texas (§11). The §6 deletion claim (document text not retained after a check completes) was adopted subject to build verification, which was completed on December 14, 2026: run records retain less than §6 describes, and no document text is stored. Published to the repository at launch, December 14, 2026, on Antoine's direction. Amended at launch the same day, on Antoine's approval, per the Gate 12 delivery-route ruling: §4 payment bullet (x402 per-call payment) and one appended sentence in §5 (settlement-order refunds).*
 
 ---
 
@@ -31,14 +31,14 @@ Citation Doctor is built to be bought and used by AI agents. When an agent purch
 ### 4. Price and payment
 
 - The hosted Citation Doctor check costs **US $2.00 per document check**, charged once, at the time of the check. It is not a subscription; there is nothing to cancel.
-- Payment is processed by Stripe. By completing checkout you agree to Stripe's terms for purchasers as presented at checkout, and you consent to these terms when checkout asks you to — Stripe records that consent, and the record is the agreement's timestamp.
+- Hosted checks are paid per call at the hosted endpoint, in USDC on the Base network, through the x402 payment protocol: the endpoint quotes the $2.00 price, your agent signs a payment authorization for exactly that amount to the endpoint's published payment address, and the payment settles only when the check runs. Your signed authorization and its on-chain settlement record are the purchase record and the agreement's timestamp, and your acceptance of these terms is recorded with the run record for the check. If a card checkout is offered for a purchase, it is processed by Stripe, and Stripe's terms for purchasers and its consent record apply to that purchase instead.
 - A "document check" is one run over one document or one URL list, subject to the size limits stated in the listing at the time of purchase. If a submitted document exceeds those limits, the check will not run and §5 applies.
 - Prices may change for future checks. A price change never affects a check already paid for.
 
 
 ### 5. Refunds
 
-- **If a paid check fails to run** — the service errors, times out, or cannot process the submitted document — the $2.00 charge for that check is refunded in full to the original payment method. No request is needed; if the failure is on our side, the refund is automatic where our systems detect it, and available on request to hello@associationsteward.com where they do not.
+- **If a paid check fails to run** — the service errors, times out, or cannot process the submitted document — the $2.00 charge for that check is refunded in full to the original payment method. No request is needed; if the failure is on our side, the refund is automatic where our systems detect it, and available on request to hello@associationsteward.com where they do not. For a check paid through the hosted endpoint's per-call payment, a failure detected before settlement means the payment never settles and no charge is made; a failure detected after settlement is refunded by return transfer to the paying address.
 - **If a check runs and returns verdicts**, the charge is not refundable because you do not like the verdicts, because some URLs were blocked or unreachable, or because a verdict later becomes stale. Blocked and unreachable are real verdicts, honestly reported — they are the product working, not failing.
 - A refund under this section is the customer's exclusive remedy for a failed check, together with the liability limit in §9.
 - Chargebacks: if a charge is disputed through your payment provider instead of through us, we will provide the provider with the checkout and consent record for that purchase.

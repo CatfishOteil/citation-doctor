@@ -6,3 +6,7 @@ run-log*.json
 *.local.json
 .env
 .DS_Store
+
+dist/
+*.egg-info/
+build/

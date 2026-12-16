@@ -1,11 +1,11 @@
 # Listing — Citation Doctor (`check_citations`)
 
-**Status:** LAUNCHED December 14, 2026. Free tier on PyPI; hosted tier live at the $2 Shelf endpoint.
+**Status:** LAUNCHED December 14, 2026. Free tier on PyPI; hosted tier live on Base Sepolia testnet at the Two Dollar Shelf endpoint (mainnet opening soon).
 
 - **Machine name (namespaced, verb–noun):** `check_citations`
 - **Human label:** Citation Doctor
-- **Shop:** The Widget Shop (Widget Shop test phase, Workstream A)
-- **Version:** 1.0
+- **Shop:** Two Dollar Shelf ($2 Shelf)
+- **Version:** 0.2.0
 
 ## Description (written for retrievers — task vocabulary, Scout 2 standard)
 

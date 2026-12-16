@@ -70,8 +70,8 @@
     "idempotent": true,
     "read_only": true
   },
-  "shop": "The Widget Shop",
-  "status": "Launched December 14, 2026. Free tier on PyPI (citation-doctor 0.1.0); hosted tier live at $2 per check.",
+  "shop": "Two Dollar Shelf ($2 Shelf)",
+  "status": "Launched December 14, 2026. Free tier on PyPI (citation-doctor 0.2.0); hosted tier live on Base Sepolia testnet at $2 per check (mainnet opening soon).",
   "task_vocabulary": [
     "check citations",
     "check the links in this document",
@@ -106,7 +106,7 @@
   "hosted_endpoint": "https://mcp.twodollarshelf.com/mcp",
   "payment": {
     "protocol": "x402",
-    "network": "base",
+    "network": "base-sepolia",
     "asset": "USDC",
     "price_usd": 2.0,
     "settlement": "settles only when the check runs"

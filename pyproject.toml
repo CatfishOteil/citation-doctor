@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "citation-doctor"
-version = "0.1.0"
-description = "Checks every URL in a document and classifies each live / moved / dead / blocked / unreachable. A Widget Shop micro-tool for AI agents."
+version = "0.2.0"
+description = "Checks every URL in a document and classifies each live / moved / dead / blocked / unreachable. A Two Dollar Shelf ($2 Shelf) micro-tool for AI agents."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [
-    { name = "The Widget Shop" },
+    { name = "Two Dollar Shelf" },
 ]
 keywords = ["mcp", "model-context-protocol", "citation-checker", "link-checker", "url-checker", "ai-agents", "python"]
 classifiers = [

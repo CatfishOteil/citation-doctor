@@ -10,7 +10,7 @@
       "transport": {
         "type": "stdio"
       },
-      "version": "0.2.1"
+      "version": "0.3.0"
     }
   ],
   "remotes": [
@@ -24,5 +24,5 @@
     "url": "https://github.com/CatfishOteil/citation-doctor"
   },
   "title": "Citation Doctor",
-  "version": "0.2.1"
+  "version": "0.3.0"
 }

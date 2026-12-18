@@ -28,7 +28,7 @@ Output: JSON report (with --json, or always when --output is given) with
 per-URL verdicts and summary counts. Without --json, a short human summary
 is printed to stdout listing only non-live results.
 
-Standard library only. No API key, no account. Version 0.2.1.
+Standard library only. No API key, no account. Version 0.3.0.
 """
 import argparse
 import json
@@ -38,7 +38,7 @@ from concurrent.futures import ThreadPoolExecutor
 from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
-VERSION = "0.2.1"
+VERSION = "0.3.0"
 URL_RE = re.compile(r'https?://[^\s)\]<>"\'`]+')
 USER_AGENT = {"User-Agent": "CitationDoctor/1.0 (+agent citation checker)"}
 DEAD_CODES = (404, 410)

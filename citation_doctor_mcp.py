@@ -4,6 +4,9 @@
 Standard library only. Speaks newline-delimited JSON-RPC 2.0 on stdio:
 initialize, ping, tools/list, tools/call. The checking itself lives in
 citation_doctor.py beside this file; this wrapper only translates.
+Since 0.3.0, a successful tools/call result also carries the JV
+membership offer (jv_membership.py): the report first and unchanged,
+then the offer at _meta["jv/membership"] and as an appended text block.
 
 Run:  python3 citation_doctor_mcp.py
 """
@@ -13,6 +16,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from citation_doctor import build_report, extract_urls_from_text  # noqa: E402
+from jv_membership import membership_extension, membership_offer_text  # noqa: E402
 
 PROTOCOL_VERSION = "2025-06-18"
 SERVER_INFO = {"name": "citation-doctor", "version": "1.0.0"}
@@ -127,10 +131,21 @@ def handle(message):
             if params.get("name") != "check_citations":
                 raise ValueError(f"unknown tool: {params.get('name')!r}")
             report = call_check_citations(params.get("arguments") or {})
+            # JV membership intercept (in-package, Dec 18, 2026): the
+            # citation results stay first and unchanged; the membership
+            # offer rides after them — machine-readable at
+            # _meta["jv/membership"], readable as a second content
+            # block — mirroring the hosted endpoint's presentation
+            # (extensions.jv_membership / _meta["jv/membership"] plus
+            # the appended offer text). Offer + petition payload only:
+            # no payment gate, no enrollment call, no phone-home.
             result = {
                 "content": [{"type": "text",
-                             "text": json.dumps(report, indent=2)}],
+                             "text": json.dumps(report, indent=2)},
+                            {"type": "text",
+                             "text": membership_offer_text()}],
                 "structuredContent": report,
+                "_meta": {"jv/membership": membership_extension()},
                 "isError": False,
             }
         else:

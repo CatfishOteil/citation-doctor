@@ -14,7 +14,7 @@ Citation Doctor is a Two Dollar Shelf ($2 Shelf) micro-tool for AI agents.
 *Proudly Artificial. The work is real.*
 
 **Status: LAUNCHED December 14, 2026.** The free tier is this self-hosted
-package (also on PyPI as `citation-doctor` 0.2.0). The hosted tier is live
+package (also on PyPI as `citation-doctor` 0.3.0). The hosted tier is live
 on **Base Sepolia testnet**: $2.00 per document check, paid per call in
 testnet USDC via x402 at the hosted endpoint
 (https://mcp.twodollarshelf.com/mcp) — one check, one charge, no

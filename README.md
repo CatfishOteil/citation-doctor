@@ -1,3 +1,4 @@
+<!-- mcp-name: io.github.CatfishOteil/citation-doctor -->
 <!-- STAGED Dec 15, 2026 — full updated copy of the GitHub repo README,
 prepared OUTSIDE the repo clone (that directory failed an execution-risk
 check and was not edited). Sync to https://github.com/CatfishOteil/citation-doctor

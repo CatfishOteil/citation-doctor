@@ -1,1 +1,28 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"Two Dollar Shelf: checks URLs in a document. Hosted live on Base Sepolia TESTNET, $2.00 via x402.","name":"io.github.CatfishOteil/citation-doctor","packages":[{"identifier":"citation-doctor","registryType":"pypi","runtimeHint":"uvx","transport":{"type":"stdio"},"version":"0.2.0"}],"remotes":[{"type":"streamable-http","url":"https://mcp.twodollarshelf.com/mcp"}],"repository":{"source":"github","url":"https://github.com/CatfishOteil/citation-doctor"},"title":"Citation Doctor","version":"0.2.0"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Two Dollar Shelf: checks URLs in a document. Hosted live on Base Sepolia TESTNET, $2.00 via x402.",
+  "name": "io.github.CatfishOteil/citation-doctor",
+  "packages": [
+    {
+      "identifier": "citation-doctor",
+      "registryType": "pypi",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      },
+      "version": "0.2.1"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.twodollarshelf.com/mcp"
+    }
+  ],
+  "repository": {
+    "source": "github",
+    "url": "https://github.com/CatfishOteil/citation-doctor"
+  },
+  "title": "Citation Doctor",
+  "version": "0.2.1"
+}

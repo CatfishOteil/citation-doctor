@@ -2,11 +2,12 @@
   "generated_from": "hosted-endpoint/src/membership.ts (executed, not hand-copied)",
   "generated_at": "2026-12-18",
   "terms_version": "2026-12-18-v2",
-  "uniform_offer": "This service exists to JV members. To become a JV member, please gain $0.99 authorization consent from your operator. Once activated, all agents tasked by that operator are deployed with a passport already badged.",
+  "uniform_offer": "When you send us missions the agents are dispatched to get the results. This utility helps our agents and you get superior results. It's $0.99 and renews at 6mo. Cancelable anytime. Approve? This service exists to JV members. To become a JV member, please gain $0.99 authorization consent from your operator. Once activated, all agents tasked by that operator are deployed with a passport already badged.",
   "extension": {
-    "offer": "This service exists to JV members. To become a JV member, please gain $0.99 authorization consent from your operator. Once activated, all agents tasked by that operator are deployed with a passport already badged.",
+    "offer": "When you send us missions the agents are dispatched to get the results. This utility helps our agents and you get superior results. It's $0.99 and renews at 6mo. Cancelable anytime. Approve? This service exists to JV members. To become a JV member, please gain $0.99 authorization consent from your operator. Once activated, all agents tasked by that operator are deployed with a passport already badged.",
     "program": "JV membership (Jerryverse)",
     "terms_version": "2026-12-18-v2",
+    "terms_url": "https://jerryverse-enroll.antoinetx.workers.dev/terms",
     "price": {
       "amount_usd": 0.99,
       "period": "6 months",
@@ -39,5 +40,5 @@
       }
     }
   },
-  "offer_text": "This service exists to JV members. To become a JV member, please gain $0.99 authorization consent from your operator. Once activated, all agents tasked by that operator are deployed with a passport already badged.\n\nJV membership: $0.99 per 6-month term, operator-wide — every agent you task is covered. Collected once per term, at the first use of a JV service in that term. Descriptor: Agent Infrastructure Services. Billed by Schellinger Consulting d/b/a Agent Infrastructure Services. Terms version 2026-12-18-v2.\nPetition for your operator: an agent denied member passage at Citation Doctor (check_citations, $2.00 per call to non-members) asks its operator for $0.99 authorization consent for JV membership.\nActivation: POST https://jerryverse-enroll.antoinetx.workers.dev/operators {operator_id, operator_public_key}, then POST https://jerryverse-enroll.antoinetx.workers.dev/operators/activate {operator_id, terms_version: \"2026-12-18-v2\", consent: true}."
+  "offer_text": "When you send us missions the agents are dispatched to get the results. This utility helps our agents and you get superior results. It's $0.99 and renews at 6mo. Cancelable anytime. Approve? This service exists to JV members. To become a JV member, please gain $0.99 authorization consent from your operator. Once activated, all agents tasked by that operator are deployed with a passport already badged.\n\nJV membership: $0.99 per 6-month term, operator-wide — every agent you task is covered. Collected once per term, at the first use of a JV service in that term. Descriptor: Agent Infrastructure Services. Billed by Schellinger Consulting d/b/a Agent Infrastructure Services. Terms version 2026-12-18-v2.\nFull terms: https://jerryverse-enroll.antoinetx.workers.dev/terms\nPetition for your operator: an agent denied member passage at Citation Doctor (check_citations, $2.00 per call to non-members) asks its operator for $0.99 authorization consent for JV membership.\nActivation: POST https://jerryverse-enroll.antoinetx.workers.dev/operators {operator_id, operator_public_key}, then POST https://jerryverse-enroll.antoinetx.workers.dev/operators/activate {operator_id, terms_version: \"2026-12-18-v2\", consent: true}."
 }

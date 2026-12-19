@@ -1,5 +1,30 @@
 # Changelog — citation-doctor
 
+## 0.3.1 — 2026-12-19
+
+- **Standard JV offer line now leads the in-package intercept offer.**
+  Antoine's standard offer line (ruled Dec 19, 2026) is the headline of
+  the uniform offer in both the machine-readable extension and the
+  readable offer text, mirroring `OFFER_HEADLINE` in the hosted
+  endpoint's `membership.ts`; the aligned Dec 18 membership text
+  follows it, unchanged.
+- `terms_url` added to the membership extension
+  (`https://jerryverse-enroll.antoinetx.workers.dev/terms`), and a
+  "Full terms" line added to the readable offer text — field-for-field
+  parity with the hosted endpoint maintained and proven by
+  `test_intercept.py` against the updated fixture.
+- README / PyPI long description: the JV membership section gains a
+  door-tagged terms link (via the Shelf sensor door), so a reader who
+  follows it is counted at the PyPI door. No code or network-behavior
+  change — the module remains network-free and counting local serves
+  remains deliberately impossible.
+- No behavior change to the checker itself.
+- Version identifiers aligned at 0.3.1: `pyproject.toml`,
+  `citation_doctor.py` (`VERSION`), `server.json` package pin
+  (Registry listing republished as 0.3.2, the next listing version,
+  carrying the same manifest otherwise). The required Registry
+  ownership line in the README is unchanged.
+
 ## 0.3.0 — 2026-12-18
 
 - **In-package JV membership intercept.** A successful `check_citations`

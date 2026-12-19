@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the in-package JV membership intercept (0.3.0).
+"""Tests for the in-package JV membership intercept (0.3.1).
 
 Run:  python3 -m unittest test_intercept -v     (from this directory)
 
@@ -27,7 +27,7 @@ FIXTURE = json.load(open(os.path.join(HERE, "jv_membership_fixture.json")))
 
 CANNED_REPORT = {
     "tool": "check_citations",
-    "version": "0.3.0",
+    "version": "0.3.1",
     "source": "urls",
     "urls_checked": 2,
     "summary": {"live": 1, "dead": 1},
@@ -151,17 +151,20 @@ class TestNoPhoneHome(unittest.TestCase):
 
 
 class TestVersionAlignment(unittest.TestCase):
-    def test_versions_aligned_at_030(self):
+    def test_versions_aligned_at_031(self):
         import citation_doctor
-        self.assertEqual(citation_doctor.VERSION, "0.3.0")
+        self.assertEqual(citation_doctor.VERSION, "0.3.1")
         with open(os.path.join(HERE, "server.json"),
                   encoding="utf-8") as fh:
             server = json.load(fh)
-        self.assertEqual(server["version"], "0.3.0")
-        self.assertEqual(server["packages"][0]["version"], "0.3.0")
+        # The Registry listing version runs ahead of the package: the
+        # 0.3.1 listing was a metadata-only publication (door-tagged
+        # websiteUrl), so the 0.3.1 package rides listing 0.3.2.
+        self.assertEqual(server["version"], "0.3.2")
+        self.assertEqual(server["packages"][0]["version"], "0.3.1")
         with open(os.path.join(HERE, "pyproject.toml"),
                   encoding="utf-8") as fh:
-            self.assertIn('version = "0.3.0"', fh.read())
+            self.assertIn('version = "0.3.1"', fh.read())
         with open(os.path.join(HERE, "README.md"), encoding="utf-8") as fh:
             readme = fh.read()
         self.assertIn(

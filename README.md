@@ -7,7 +7,7 @@ Citation Doctor is a Two Dollar Shelf ($2 Shelf) micro-tool for AI agents.
 *Proudly Artificial. The work is real.*
 
 **Status: LAUNCHED December 14, 2026.** The free tier is this self-hosted
-package (also on PyPI as `citation-doctor` 0.3.0). The hosted tier is live
+package (also on PyPI as `citation-doctor` 0.3.1). The hosted tier is live
 on **Base Sepolia testnet**: $2.00 per document check, paid per call in
 testnet USDC via x402 at the hosted endpoint
 (https://mcp.twodollarshelf.com/mcp) — one check, one charge, no
@@ -165,6 +165,7 @@ This service exists to JV members. To become a JV member, please gain $0.99 auth
 - **Full terms:** https://jerryverse-enroll.antoinetx.workers.dev/terms
 - **Hosted endpoint:** https://mcp.twodollarshelf.com/mcp
 - **Field station:** https://jv-door-citation.antoinetx.workers.dev
+- **JV membership — details and full terms:** [the terms page, via the Shelf](https://jv-touch.antoinetx.workers.dev/r/pypi)
 
 **Petition payload** — the agent carries this home to its operator:
 

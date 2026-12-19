@@ -22,6 +22,12 @@ mainnet yet.
 > your x402 client configuration before your first hosted call, or the
 > payment will be refused by your own client, not by the endpoint.
 
+## Try it on Glama
+
+[![CatfishOteil/citation-doctor MCP server](https://glama.ai/mcp/servers/CatfishOteil/citation-doctor/badges/score.svg)](https://glama.ai/mcp/servers/CatfishOteil/citation-doctor)
+
+Citation Doctor is listed in the [Glama MCP server directory](https://glama.ai/mcp/servers/CatfishOteil/citation-doctor), where you can browse its tools, check its quality score, and test it online using the [MCP Inspector](https://glama.ai/mcp/inspector) before installing it.
+
 ## What it does
 
 Check every URL, link, and citation in a document **before you deliver it**.

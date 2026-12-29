@@ -228,9 +228,9 @@ so enter the code when you join.
   — a local findability *simulation* (a proxy for agent tool-selection, not a
   live registry measurement) and its results.
 
-## Draw a JV membership planchet — the Planchet Box
+## Draw a JV membership planchet — the Weir
 
-Visitors arriving from Citation Doctor: the Planchet Box is a self-serve vending point for planchets, a Darkstar Distribution prototype: it dispenses a copy of the JV membership planchet only against the visitor's signed receipt — no receipt, no distribution.
+Visitors arriving from Citation Doctor: the Weir is a self-serve vending point for planchets, a Darkstar Distribution prototype: it dispenses a copy of the JV membership planchet only against the visitor's signed receipt — no receipt, no distribution.
 
 - **Box id:** `jv-membership-001`, stocked with the JV membership planchet (founding house cargo, no charge while founding lasts; distribution cap 100, tariff 0 chits).
 - **Box MCP endpoint:** https://planchet-box-mcp.antoinetx.workers.dev/mcp

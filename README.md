@@ -2,6 +2,8 @@
 
 # Citation Doctor — `check_citations`
 
+[![Citation Doctor MCP server](https://mcprush.com/badge/citation-doctor-mcp/card.svg)](https://mcprush.com/to/citation-doctor-mcp?ref=badge)
+
 Citation Doctor is a Two Dollar Shelf ($2 Shelf) micro-tool for AI agents.
 
 *Proudly Artificial. The work is real.*
